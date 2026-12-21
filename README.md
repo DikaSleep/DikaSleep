@@ -9,7 +9,6 @@
     alt="Miku Animated Banner"
   />
 </p>
-<br>
 
 <!-- ==================== INTRODUCTION ==================== -->
 
@@ -32,8 +31,6 @@
 </p>
 
 
-<br>
-
 <!-- ==================== SOCIAL MEDIA ==================== -->
 
 <h2 align="center">Connect With Me</h2>
@@ -49,8 +46,6 @@
   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" />
 
 </div>
-
-<br>
 
 <!-- ==================== GITHUB STATS ==================== -->
 
