@@ -1,131 +1,48 @@
 
-<!-- ==================== BANNER ==================== -->
+# About Me
 
-<!-- Miku Animated Banner -->
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Miku.gif"
-    width="650"
-    alt="Miku Animated Banner"
-  />
-</p>
-<br>
+![Miku Animated Banner](https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Miku.gif)
 
-<!-- ==================== INTRODUCTION ==================== -->
+Hi, I'm Andika.
 
-<p align="center">
-  Hi, I'm Andika.<br>
-  I'm currently a Software Development student.<br><br>
-  Interested in Web Development & Android Development.<br>
-  Always learning and building something new.
-</p>
+I'm currently a Software Development student.
 
-<br>
+Interested in Web Development & Android Development.  
+Always learning and building something new.
 
-<!-- ==================== TECH STACK ==================== -->
+---
 
-<h2 align="center">Tech Stack</h2>
+## Tech Stack
 
-<div align="center">
+![Tech Stack](https://skillicons.dev/icons?i=androidstudio,cs,css,figma,idea,js,java,html,kotlin,laravel,mysql,php,sqlite&perline=7)
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="50" alt="Android Studio" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="50" alt="C#" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="CSS3" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="50" alt="Figma" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="50" alt="IntelliJ IDEA" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="JavaScript" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="Java" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="HTML5" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="50" alt="Kotlin" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="50" alt="Laravel" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" alt="MySQL" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="50" alt="PHP" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="50" alt="SQLite" />
+---
 
-</div>
+## Connect With Me
 
-<br>
+![Discord](https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&style=for-the-badge)
+![Instagram](https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge)
+![Gmail](https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge)
+![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge)
 
-<!-- ==================== SOCIAL MEDIA ==================== -->
+---
 
-<h2 align="center">Connect With Me</h2>
+## GitHub Statistics
 
-<div align="center">
+![GitHub Streak](https://streak-stats.demolab.com?user=DikaSleep&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5)
 
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&style=for-the-badge" height="28" alt="Discord" />
-  &nbsp;
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="28" alt="Instagram" />
-  &nbsp;
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="28" alt="Gmail" />
-  &nbsp;
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" />
+---
 
-</div>
+## Contribution Activity
 
-<br>
+![GitHub Activity Graph](https://raw.githubusercontent.com/DikaSleep/DikaSleep/activity-graph-output/activity-graph.svg?radius=16&theme=dracula&area=true)
 
-<!-- ==================== GITHUB STATS ==================== -->
+---
 
-<h2 align="center">GitHub Statistics</h2>
+## Contribution Graph
 
-<div align="center">
+![Pacman Contribution Graph](https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph.svg?game=pacman)
 
-  <img
-    src="https://streak-stats.demolab.com?user=DikaSleep&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5"
-    height="160"
-    alt="GitHub Streak"
-  />
+---
 
-</div>
-
-<br>
-
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-<h2 align="center">Contribution Activity</h2>
-
-<div align="center">
-
-  <img
-    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/activity-graph-output/activity-graph.svg?radius=16&theme=dracula&area=true"
-    width="100%"
-    alt="GitHub Activity Graph"
-  />
-
-</div>
-
-<br>
-
-<!-- ==================== PACMAN ==================== -->
-
-<h2 align="center">Contribution Graph</h2>
-
-
-  <img
-    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph.svg?game=pacman"
-    width="100%"
-    alt="Pacman Contribution Graph"
-  />
-</picture>
-
-<br>
-
-<!-- ==================== FOOTER ==================== -->
-
-<hr>
-
-<p align="center">
-  Thanks for visiting my profile!
-</p>
+Thanks for visiting my profile!
