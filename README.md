@@ -108,25 +108,9 @@
 
 <!-- ==================== PACMAN ==================== -->
 
-<h2 align="center">Contribution Graph</h2>
+## Contribution Graph
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph-dark.svg?game=pacman"
-  />
-
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph.svg?game=pacman"
-  />
-
-  <img
-    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph.svg?game=pacman"
-    width="100%"
-    alt="Pacman Contribution Graph"
-  />
-</picture>
+![Pacman Dark](https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph-dark.svg?game=pacman)
 
 <br>
 
