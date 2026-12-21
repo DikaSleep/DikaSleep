@@ -62,7 +62,7 @@
 
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=DikaSleep&layout=compact&langs_count=6&theme=default&hide_border=false&custom_title=Most%20Used%20Languages"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=DikaSleep&layout=compact&langs_count=6&theme=dracula&hide_border=true&custom_title=Most%20Used%20Languages"
       width="40%"
       alt="Most Used Languages"
     />
@@ -70,7 +70,7 @@
 
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img
-      src="https://github-readme-stats.vercel.app/api?username=DikaSleep&show_icons=true&theme=default&hide_border=false&include_all_commits=true&custom_title=DikaSleep%27s%20GitHub%20Stats"
+      src="https://github-readme-stats.vercel.app/api?username=DikaSleep&show_icons=true&theme=dracula&hide_border=true&hide=commits"
       width="55%"
       alt="GitHub Statistics"
     />
@@ -132,3 +132,4 @@
 <p align="center">
   Thanks for visiting my profile!
 </p>
+```
