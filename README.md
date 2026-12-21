@@ -5,10 +5,12 @@
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Miku.gif"
-    width="2000"
+    width="650"
     alt="Miku Animated Banner"
   />
 </p>
+
+<br>
 
 <!-- ==================== INTRODUCTION ==================== -->
 
@@ -16,6 +18,8 @@
   Hi, I'm Andika.<br>
   I'm currently a Software Development student.
 </p>
+
+<br>
 
 <!-- ==================== TECH STACK ==================== -->
 
@@ -30,6 +34,7 @@
   </a>
 </p>
 
+<br>
 
 <!-- ==================== SOCIAL MEDIA ==================== -->
 
@@ -47,9 +52,35 @@
 
 </div>
 
-<!-- ==================== GITHUB STATS ==================== -->
+<br>
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
 
 <h2 align="center">GitHub Statistics</h2>
+
+<div align="center">
+
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=DikaSleep&layout=compact&langs_count=6&theme=default&hide_border=false&custom_title=Most%20Used%20Languages"
+      width="40%"
+      alt="Most Used Languages"
+    />
+  </a>
+
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=DikaSleep&show_icons=true&theme=default&hide_border=false&include_all_commits=true&custom_title=DikaSleep%27s%20GitHub%20Stats"
+      width="55%"
+      alt="GitHub Statistics"
+    />
+  </a>
+
+</div>
+
+<br>
+
+<!-- ==================== GITHUB STREAK ==================== -->
 
 <div align="center">
 
