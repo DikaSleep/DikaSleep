@@ -40,22 +40,22 @@
 
 <div align="center">
 
- <a href="https://discord.gg/pC5Mwwcej" target="_blank">
+ <a href="https://discord.gg/pC5Mwwcej" target="_blank" style="text-decoration: none;">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&style=for-the-badge" height="28" alt="Discord" />
   </a>
   &nbsp;
   
- <a href="LINK_INSTAGRAM" target="_blank">
+ <a href="LINK_INSTAGRAM" target="_blank"  style="text-decoration: none;">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="28" alt="Instagram" />
   </a>
   &nbsp;
 
-  <a href="mailto:EMAIL_KAMU">
+  <a href="mailto:EMAIL_KAMU"  style="text-decoration: none;">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="28" alt="Gmail" />
   </a>
   &nbsp;
 
-  <a href="LINK_LINKEDIN" target="_blank">
+  <a href="LINK_LINKEDIN" target="_blank" style="text-decoration: none;">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" />
   </a>
 
