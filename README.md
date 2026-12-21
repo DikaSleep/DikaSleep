@@ -5,7 +5,7 @@
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Miku.gif"
-    width="900"
+    width="2000"
     alt="Miku Animated Banner"
   />
 </p>
