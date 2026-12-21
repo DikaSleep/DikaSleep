@@ -15,9 +15,7 @@
 
 <p align="center">
   Hi, I'm Andika.<br>
-  I'm currently a Software Development student.<br><br>
-  Interested in Web Development & Android Development.<br>
-  Always learning and building something new.
+  I'm currently a Software Development student.
 </p>
 
 <br>
