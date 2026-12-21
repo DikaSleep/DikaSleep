@@ -1,3 +1,12 @@
+<!-- Animated Banner -->
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Andika-banner.gif"
+    width="100%"
+    alt="Andika Banner"
+  />
+</p>
+
 <h1 data-importer="text" align="center">Hello Word  I'm Andika</h1>
 
 ###
