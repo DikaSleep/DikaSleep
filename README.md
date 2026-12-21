@@ -1,14 +1,14 @@
 
 <!-- ==================== BANNER ==================== -->
 
+<!-- Miku Animated Banner -->
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Miku.gif"
-    width="800"
+    width="650"
     alt="Miku Animated Banner"
   />
 </p>
-
 <br>
 
 <!-- ==================== INTRODUCTION ==================== -->
