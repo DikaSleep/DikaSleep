@@ -19,7 +19,6 @@
   I'm currently a Software Development student.
 </p>
 
-<br>
 
 <!-- ==================== TECH STACK ==================== -->
 
@@ -34,7 +33,6 @@
   </a>
 </p>
 
-<br>
 
 <!-- ==================== SOCIAL MEDIA ==================== -->
 
@@ -51,13 +49,6 @@
   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="28" alt="LinkedIn" />
 
 </div>
-
-<br>
-
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
 
 
 <h2 align="center">GitHub Statistics</h2>
