@@ -108,9 +108,16 @@
 
 <!-- ==================== PACMAN ==================== -->
 
-## Contribution Graph
+<h2 align="center">Contribution Graph</h2>
 
-![Pacman Dark](https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph-dark.svg?game=pacman)
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/pacman-output/pacman-contribution-graph-dark.svg?game=pacman"
+    width="100%"
+    alt="Pacman Contribution Graph"
+    style="filter: invert(1) hue-rotate(180deg);"
+  />
+</p>
 
 <br>
 
