@@ -6,6 +6,7 @@
   <img
     src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Miku.gif"
     width="100%"
+    height = "200"
     alt="Miku Animated Banner"
   />
 </p>
