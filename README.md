@@ -13,10 +13,6 @@
 
 <!-- ==================== INTRODUCTION ==================== -->
 
-<h1 align="center">Hello World, I'm Andika</h1>
-
-<h3 align="center">About Me</h3>
-
 <p align="center">
   Hi, I'm Andika.<br>
   I'm currently a Software Development student.<br><br>
