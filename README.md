@@ -56,38 +56,23 @@
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+
+
 <h2 align="center">GitHub Statistics</h2>
 
 <table align="center">
   <tr>
-
-    <!-- MOST USED LANGUAGES -->
     <td align="center" valign="middle">
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=DikaSleep&layout=compact&langs_count=5&card_width=250&theme=dracula&hide_border=true&custom_title=Most%20Used%20Languages"
-        width="250"
-        alt="Most Used Languages"
-      />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DikaSleep&layout=compact&langs_count=5&theme=dracula&hide_border=true&card_width=250" width="250" alt="Most Used Languages" />
     </td>
-
-    <!-- GITHUB STREAK -->
     <td align="center" valign="middle">
-      <img
-        src="https://streak-stats.demolab.com?user=DikaSleep&theme=dracula&hide_border=true&border_radius=5&card_width=250&card_height=195"
-        width="250"
-        alt="GitHub Streak"
-      />
+      <img src="https://streak-stats.demolab.com?user=DikaSleep&theme=dracula&hide_border=true&border_radius=5&card_width=250" width="250" alt="GitHub Streak" />
     </td>
-
-    <!-- GITHUB STATS -->
     <td align="center" valign="middle">
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=DikaSleep&show_icons=true&theme=dracula&hide_border=true&hide=commits&card_width=250"
-        width="250"
-        alt="GitHub Statistics"
-      />
+      <img src="https://github-readme-stats.vercel.app/api?username=DikaSleep&show_icons=true&theme=dracula&hide_border=true&hide=commits&card_width=250" width="250" alt="GitHub Statistics" />
     </td>
-
   </tr>
 </table>
 
