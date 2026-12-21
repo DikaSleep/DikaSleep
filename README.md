@@ -1,9 +1,10 @@
 <!-- Animated Banner -->
+<!-- Miku Animated Banner -->
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Andika-banner.gif"
+    src="https://raw.githubusercontent.com/DikaSleep/DikaSleep/main/Miku.gif"
     width="100%"
-    alt="Andika Banner"
+    alt="Miku Animated Banner"
   />
 </p>
 
